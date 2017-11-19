@@ -45,12 +45,16 @@
 
 8) 성능테스트 
  - 스크롤시 평균 fps : 스크롤시 fps 값 계산,, 24fps -> Fluid Motion, 30~60fps 차이 못느낌
- - cold start time...
+ - cold start time : 앱이 커질수록 초기 세팅 방대해져 느려질 수 있다, reportFullyDrawn() 메소드를 통해 접근 가능 : 시간이 얼마나 걸리면서 ui가 그려지나.. 
+ - mock ui testing과 동시에 진행. 
+ - Tiny Dancer 연동 : frame 테스트 로그 남김
  
 ### PERFORMANCE TESTING : 성능 저하 확인 및 방지
 ### RELEASE : 안전하게 배포
 
-### SUMMARY
-## 배포 프로세스 공유 및 개선
-## 안드로이드 테스팅 설계 및 시행착오
-## 앞으로의 개발 방향 
+## SUMMARY
+### 개선된 프로세스를 통해 품질 향상이 가능하다. 
+### github.com/wotomas/newyorktimesmvp
+### 배포 프로세스 공유 및 개선
+### 안드로이드 테스팅 설계 및 시행착오
+### 앞으로의 개발 방향 
