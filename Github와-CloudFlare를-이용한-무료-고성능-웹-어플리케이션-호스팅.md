@@ -96,4 +96,7 @@ DATA서버
 # DEMO
 ### HUGO를 이용해서 GITHUB PAGE, NETLIFY를 이용하여 호스팅 2가지 제공 
 ### https://github.com/posquit0/identity-web
-
+### http://gdg.posquit0.com/
+- GITHUB : CNAME 설정
+- CloudFlaare : CNAME 설정하면 CDN활용 가능 
+-- Crpyto : ssl인증서 사용 가능 
