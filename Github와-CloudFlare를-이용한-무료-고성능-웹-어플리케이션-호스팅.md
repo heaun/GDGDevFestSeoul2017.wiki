@@ -6,7 +6,7 @@
 -어떤 웹서비스를 만드려고 하는지가 우선! 
  - 개인, 웹, api document, dashboard... 등이 있기 때문에 최선의 기술이 무엇인지.. 
 
-##history of web
+## history of web
 - html  
 -- 구조적으로 문서를 작성하기 위한 마크업 언어.  
 -- 1993
@@ -67,8 +67,8 @@ DATA서버
  -- Babel, post css webpack같은 모던 빌드 도구 활용하여 최신 js 문법 사용
  -- 빌드 자동화로 JAMStack 마크업 변경사항 실시간 확인  
 
-#DEPLOYMENT
-##GitHub pages + CloudFlare
+# DEPLOYMENT
+## GitHub pages + CloudFlare
 -- Github
 --- 사용자, 그룹, 프로젝트의 static web site 무료 호스팅 
 --- github.io 도메인을 사용하여 https/ssl 지원 : custom 도메인을 사용할땐 ssl 사용 못함. 
@@ -80,7 +80,7 @@ DATA서버
 --- 무료로 전세계 cdn, ssl 인증서, ddos 방어 서비스 제공.. 
 --- 개인 도메인을 소유하고 있어야 하며, 네임서버를 CloudFlare로 설정 필요. 
 
-##Netlify : JAMStack 개념을 만듬 
+## Netlify : JAMStack 개념을 만듬 
 -- GitHub / BitBucket / GitLab 계정 연동 및 쉬운 프로젝트 호스팅
 -- 무료로 cdn, ssl, 지속적 배포(Continuous Deployment) 제공
 -- 공식 api, cli 도구 제공 
@@ -94,6 +94,6 @@ DATA서버
 -- router : 도메인 관리 
 
 # DEMO
-### HUGO를 이용해서 GITHUB PAGE, NETLIFY를 이요하여 호스팅 2가지 제공 
-
+### HUGO를 이용해서 GITHUB PAGE, NETLIFY를 이용하여 호스팅 2가지 제공 
+### https://github.com/posquit0/identity-web
 
