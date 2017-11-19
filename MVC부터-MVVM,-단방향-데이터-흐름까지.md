@@ -48,7 +48,7 @@ View가 model을 다루는 방식에 두가지 스타일이 있다.
 
 ### FLUX패턴
 ACTION -> DISPATCHER -> STORE - VIEW
-               |________ACTION___|
+               |_______ACTION___|
 DISPATCHER : 어디서 호출할지 결정됨. (eventbus)
 STORE : SOTRE의 값이 VIEW에게 전달하여 화면을 구성 (핸들러)
-Rxjava, 반응형, eventbus
+Rxjava (함수형), 반응형, eventbus
