@@ -100,3 +100,10 @@ DATA서버
 - GITHUB : CNAME 설정
 - CloudFlaare : CNAME 설정하면 CDN활용 가능 
 -- Crpyto : ssl인증서 사용 가능 
+
+## CICD를 구축하기 위해서 많이 노력하지만 netlify는 다 지원함. 
+
+#SUMMARY
+### 서비스 목적에 맞는 웹 기술 스택을 사용하자. 
+ - API문서 : STATIC GEN
+ - 회사 : 검색엔진 노출 REACT인경우에는 서버사이드 빌드를 해야해서 
