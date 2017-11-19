@@ -43,6 +43,10 @@
    - 저장해둔 Gcloud 서비스 키를 이용해서 firebase에 업로드..
    - 결과값을 받아서 개발자들에게 노티...
 
+8) 성능테스트 
+ - 스크롤시 평균 fps : 스크롤시 fps 값 계산,, 24fps -> Fluid Motion, 30~60fps 차이 못느낌
+ - cold start time...
+ 
 ### PERFORMANCE TESTING : 성능 저하 확인 및 방지
 ### RELEASE : 안전하게 배포
 
